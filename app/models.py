@@ -41,3 +41,4 @@ class MediaOut(BaseModel):
 class MediaUploadResponse(BaseModel):
     media_id: int
     duplicate: bool
+

@@ -29,3 +29,4 @@ def test_locks():
     r = client.post(f"/translations/{tid}/unlock", json={"owner": "alice"})
     assert r.status_code == 200
     assert r.json()["released"] is True
+

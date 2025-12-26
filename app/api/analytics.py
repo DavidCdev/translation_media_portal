@@ -12,3 +12,4 @@ async def get_summary(request: Request, since: str | None = None):
     if since:
         parsed = datetime.fromisoformat(since)
     return summary(db, parsed)
+

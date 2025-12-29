@@ -30,3 +30,4 @@ async def push_translation(tid: int, payload: dict | None = None, request: Reque
 
     results = await push_to_sites(sites, rec)
     return {"pushed": len(results), "results": results}
+

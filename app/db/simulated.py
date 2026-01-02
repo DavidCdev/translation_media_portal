@@ -120,3 +120,4 @@ class SimulatedDB:
 
     def get_lock(self, tid: int) -> Dict | None:
         return getattr(self, "_locks", {}).get(tid)
+

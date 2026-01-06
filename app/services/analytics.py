@@ -28,3 +28,4 @@ def summary(db, since: datetime | None = None) -> dict:
         "avg_time_to_translate_seconds": avg_time,
         "backlog": backlog,
     }
+

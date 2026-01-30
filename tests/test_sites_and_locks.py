@@ -30,3 +30,4 @@ def test_locks():
     assert r.status_code == 200
     assert r.json()["released"] is True
 
+
